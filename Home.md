@@ -1,7 +1,15 @@
 Welcome to the Christmas-Lights wiki!
-https://developer.mozilla.org/es/docs/Web/CSS/border-radius
-https://css-tricks.com/almanac/properties/p/position/
-https://developer.mozilla.org/es/docs/Web/CSS/bottom
-https://developer.mozilla.org/es/docs/Web/CSS/top
-https://developer.mozilla.org/es/docs/Web/CSS/border-width
-https://es.learnlayout.com/inline-block.html
+
+### Draw globe
+- [Border Radius](https://developer.mozilla.org/es/docs/Web/CSS/border-radius)
+- [Position](https://css-tricks.com/almanac/properties/p/position/)
+- [Bottom](https://developer.mozilla.org/es/docs/Web/CSS/bottom)
+- [Top](https://developer.mozilla.org/es/docs/Web/CSS/top)
+- [Border Width](https://developer.mozilla.org/es/docs/Web/CSS/border-width)
+- [Inline block](https://es.learnlayout.com/inline-block.html)
+
+### Off / Start Animation
+- [Animation](https://css-tricks.com/almanac/properties/a/animation/)
+- [Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
+- [CSS Animation for begginers](https://thoughtbot.com/blog/css-animation-for-beginners)
+- [css animation rocks](https://cssanimation.rocks/)
